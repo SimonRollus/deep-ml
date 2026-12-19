@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 1 math · 0 intuition
+**2** solved · 0 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-19 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-19 | [solution](intuition/match-score-match-score) |
 
 ---
 

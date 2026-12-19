@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:11:15.149Z",
+  "generated_at": "2026-12-19T23:19:25.298Z",
   "items": {
     "math:21": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
       "first_solved_at": "2026-12-19T23:11:18.219Z",
       "last_pushed_at": "2026-12-19T23:11:18.219Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-19T23:19:31.512Z",
+      "last_pushed_at": "2026-12-19T23:19:31.512Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
