@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:55:33.322Z",
+  "generated_at": "2026-12-22T20:58:31.410Z",
   "items": {
     "math:21": {
       "kind": "math",
@@ -315,6 +315,19 @@
       "last_pushed_at": "2026-12-22T20:55:32.623Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-22T20:58:30.571Z",
+      "last_pushed_at": "2026-12-22T20:58:30.571Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
