@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:02:06.837Z",
+  "generated_at": "2026-12-22T19:33:19.162Z",
   "items": {
     "math:21": {
       "kind": "math",
@@ -276,6 +276,19 @@
       "last_pushed_at": "2026-12-22T19:02:06.199Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1072": {
+      "kind": "problem",
+      "id": "1072",
+      "title": "Pairwise Cosine Similarity Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1072",
+      "path": "problems/1072-pairwise-cosine-similarity-matrix",
+      "first_solved_at": "2026-12-22T19:33:18.521Z",
+      "last_pushed_at": "2026-12-22T19:33:18.521Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
