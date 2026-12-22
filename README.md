@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 14 problems · 0 labs · 5 math · 7 intuition
+**27** solved · 14 problems · 0 labs · 5 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-20 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-20 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-22 | [solution](intuition/fair-share-fair-share) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-22 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-19 | [solution](intuition/match-score-match-score) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-22 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
