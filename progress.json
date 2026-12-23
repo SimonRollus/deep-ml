@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:08:03.113Z",
+  "generated_at": "2026-12-23T16:41:27.701Z",
   "items": {
     "math:21": {
       "kind": "math",
@@ -417,6 +417,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-23T16:08:02.684Z",
       "last_pushed_at": "2026-12-23T16:08:02.684Z"
+    },
+    "intuition:scores-into-chances": {
+      "kind": "intuition",
+      "id": "scores-into-chances",
+      "title": "Scores into chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/scores-into-chances",
+      "path": "intuition/scores-into-chances-scores-into-chances",
+      "first_solved_at": "2026-12-23T16:41:27.794Z",
+      "last_pushed_at": "2026-12-23T16:41:27.794Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
