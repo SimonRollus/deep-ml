@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 15 problems · 0 labs · 6 math · 15 intuition
+**37** solved · 15 problems · 0 labs · 6 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-22 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-22 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-22 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-23 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-23 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-23 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
