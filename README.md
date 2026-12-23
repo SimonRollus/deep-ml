@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 14 problems · 0 labs · 5 math · 12 intuition
+**32** solved · 14 problems · 0 labs · 5 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-22 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-22 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-22 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-23 | [solution](intuition/which-words-matter-which-words-matter) |
 
 ---
 
