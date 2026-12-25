@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:34:21.002Z",
+  "generated_at": "2026-12-25T00:36:15.234Z",
   "items": {
     "math:21": {
       "kind": "math",
@@ -560,6 +560,17 @@
       "last_pushed_at": "2026-12-25T00:34:20.475Z",
       "language": "python",
       "lines": 14
+    },
+    "math:30": {
+      "kind": "math",
+      "id": "30",
+      "title": "ML Workflow Basics",
+      "difficulty": "easy",
+      "category": "Supervised learning setup",
+      "url": "https://www.deep-ml.com/math-problems/30",
+      "path": "math/0030-ml-workflow-basics",
+      "first_solved_at": "2026-12-25T00:36:14.564Z",
+      "last_pushed_at": "2026-12-25T00:36:14.564Z"
     }
   }
 }
